@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinSight AI
 
 **AI-Powered Financial Intelligence and Decision Support Agent for Businesses**
@@ -69,3 +70,6 @@ curl http://localhost:5000/api/health
 ```
 
 Open `http://localhost:5173` in your browser.
+=======
+# FinSight
+>>>>>>> 25e9d65a2ca2774339f2af5150925fe228b8c835
